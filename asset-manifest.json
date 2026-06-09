@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/auction-platform-dapp/static/css/main.6f0588e2.css",
+    "main.js": "/auction-platform-dapp/static/js/main.ae9ec886.js",
+    "static/js/453.9add4c9c.chunk.js": "/auction-platform-dapp/static/js/453.9add4c9c.chunk.js",
+    "index.html": "/auction-platform-dapp/index.html",
+    "main.6f0588e2.css.map": "/auction-platform-dapp/static/css/main.6f0588e2.css.map",
+    "main.ae9ec886.js.map": "/auction-platform-dapp/static/js/main.ae9ec886.js.map",
+    "453.9add4c9c.chunk.js.map": "/auction-platform-dapp/static/js/453.9add4c9c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6f0588e2.css",
+    "static/js/main.ae9ec886.js"
+  ]
+}
